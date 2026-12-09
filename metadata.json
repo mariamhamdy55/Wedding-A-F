@@ -1,0 +1,8 @@
+{
+  "name": "دعوة زفاف فرح وأحمد | Farah & Ahmed Wedding",
+  "description": "دعوة زفاف رقمية تفاعلية لحفل زفاف فرح وأحمد - الجمعة ١٤ مايو ٢٠٢٧ - قاعة اللوتس الملكية، القاهرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
